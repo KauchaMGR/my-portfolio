@@ -1,10 +1,11 @@
-import React from 'react'
+
+import SkillsSection from '../sections/SkillsSection'
 
 function Skills() {
   return (
-    <div>
-      <h1> this is skill page</h1>
-    </div>
+    <>
+      <SkillsSection />
+    </>
   )
 }
 

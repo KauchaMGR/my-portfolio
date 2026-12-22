@@ -1,10 +1,11 @@
-import React from 'react'
+
+import Hero from '../sections/Hero'
 
 function Home() {
   return (
-    <div>
-    <h1>this is home page</h1>
-    </div>
+    <>
+      <Hero />
+    </>
   )
 }
 
