@@ -1,10 +1,11 @@
-import React from 'react'
+
+import ProjectsSection from '../sections/ProjectsSection'
 
 function Projects() {
   return (
-    <div>
-       <h1> this is project page</h1>
-    </div>
+    <>
+      <ProjectsSection />
+    </>
   )
 }
 
