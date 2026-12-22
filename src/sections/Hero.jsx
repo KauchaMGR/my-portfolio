@@ -1,12 +1,10 @@
 
 import { Link } from 'react-router'
-import {
-  Github,
-  Linkedin,
-  ArrowUpRight,
-  Download,
-  Code2,
-} from 'lucide-react'
+import { ArrowUpRight, Download, Code2 } from "lucide-react";
+
+// 2. Social & Brand Logos -> Import from react-icons/fa
+import { FaGithub, FaLinkedin } from "react-icons/fa";
+
 
 function Hero() {
   return (
@@ -63,7 +61,7 @@ function Hero() {
               aria-label="GitHub"
               className="text-gray-600 hover:text-blue-600 transition-colors"
             >
-              <Github size={22} />
+             <FaGithub size={24} />
             </a>
 
             <a
@@ -73,7 +71,7 @@ function Hero() {
               aria-label="LinkedIn"
               className="text-gray-600 hover:text-blue-600 transition-colors"
             >
-              <Linkedin size={22} />
+              <FaLinkedin size={24} />
             </a>
           </div>
         </div>
