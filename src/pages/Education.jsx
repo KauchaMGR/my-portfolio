@@ -1,11 +1,13 @@
-import React from 'react'
+
+import EducationSection from '../sections/EducationSection'
 
 function Education() {
   return (
-    <div>
-      <h1>this is education page</h1>
-    </div>
+    <>
+      <EducationSection />
+    </>
   )
 }
 
 export default Education
+

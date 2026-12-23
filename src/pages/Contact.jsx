@@ -1,10 +1,11 @@
-import React from 'react'
+
+import ContactSection from '../sections/ContactSection'
 
 function Contact() {
   return (
-    <div>
-      <h1>this is conatact page</h1>
-    </div>
+    <>
+      <ContactSection />
+    </>
   )
 }
 
